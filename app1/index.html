@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rock Paper Scissors - Player</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Login -->
+    <div id="login">
+        <h1>Rock Paper Scissors</h1>
+        <input type="text" id="name" placeholder="Your name">
+        <button onclick="joinGame()">Join</button>
+        <div id="error"></div>
+    </div>
+
+    <!-- Game -->
+    <div id="game" style="display: none;">
+        <h1>Welcome <span id="playerName"></span>!</h1>
+        <p>Score: <span id="score">0</span></p>
+        <p>Round: <span id="round">1</span></p>
+        
+        <h3>Make your move:</h3>
+        <button id="rockBtn" onclick="makeMove('rock')">Rock</button>
+        <button id="paperBtn" onclick="makeMove('paper')">Paper</button>
+        <button id="scissorsBtn" onclick="makeMove('scissors')">Scissors</button>
+        
+        <div id="status"></div>
+        <div id="result"></div>
+        
+        <h3>Players:</h3>
+        <div id="players"></div>
+    </div>
+
+    <script src="https://cdn.socket.io/4.8.1/socket.io.min.js"></script>
+    <script src="index.js"></script>
+</body>
+</html>
